@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 600" width="480" height="600" role="img" aria-label="Reserved portrait frame for Kshitiz Jain">
+  <rect width="480" height="600" fill="#111317"/>
+  <!-- Architectural grid hairlines -->
+  <line x1="24" y1="24" x2="456" y2="24" stroke="#242936" stroke-width="1"/>
+  <line x1="24" y1="576" x2="456" y2="576" stroke="#242936" stroke-width="1"/>
+  <line x1="24" y1="24" x2="24" y2="576" stroke="#242936" stroke-width="1"/>
+  <line x1="456" y1="24" x2="456" y2="576" stroke="#242936" stroke-width="1"/>
+
+  <!-- Corner registration marks in Persian blue -->
+  <path d="M24 52 V24 H52" fill="none" stroke="#1C39BB" stroke-width="2"/>
+  <path d="M428 24 H456 V52" fill="none" stroke="#1C39BB" stroke-width="2"/>
+  <path d="M24 548 V576 H52" fill="none" stroke="#1C39BB" stroke-width="2"/>
+  <path d="M428 576 H456 V548" fill="none" stroke="#1C39BB" stroke-width="2"/>
+
+  <!-- Subtle center crosshair -->
+  <line x1="240" y1="230" x2="240" y2="270" stroke="#2E3545" stroke-width="1"/>
+  <line x1="220" y1="250" x2="260" y2="250" stroke="#2E3545" stroke-width="1"/>
+  <circle cx="240" cy="250" r="28" fill="none" stroke="#242936" stroke-width="1"/>
+
+  <!-- Caption -->
+  <text x="240" y="330" text-anchor="middle" font-family="ui-monospace, 'Cascadia Code', Consolas, monospace" font-size="13" letter-spacing="2" fill="#A1A6B0">PORTRAIT RESERVED</text>
+  <text x="240" y="356" text-anchor="middle" font-family="ui-monospace, 'Cascadia Code', Consolas, monospace" font-size="11" letter-spacing="1" fill="#6F7580">4 : 5 ASPECT RATIO</text>
+  <text x="240" y="538" text-anchor="middle" font-family="ui-monospace, 'Cascadia Code', Consolas, monospace" font-size="11" fill="#6F7580">Replace with assets/images/profile.jpg</text>
+</svg>

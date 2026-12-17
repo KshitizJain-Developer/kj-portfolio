@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" shape-rendering="crispEdges" role="img" aria-label="KJ pixel monogram">
+  <rect width="64" height="64" fill="#0B0C0E"/>
+  <!-- Block bevel frame -->
+  <rect x="2" y="2" width="60" height="2" fill="#323846"/>
+  <rect x="2" y="2" width="2" height="60" fill="#323846"/>
+  <rect x="2" y="60" width="60" height="2" fill="#171A20"/>
+  <rect x="60" y="2" width="2" height="60" fill="#171A20"/>
+  <!-- Pixel K -->
+  <rect x="12" y="18" width="5" height="28" fill="#EDEBE6"/>
+  <rect x="17" y="29" width="5" height="6" fill="#EDEBE6"/>
+  <rect x="22" y="23" width="4" height="6" fill="#EDEBE6"/>
+  <rect x="26" y="18" width="4" height="5" fill="#EDEBE6"/>
+  <rect x="22" y="35" width="4" height="6" fill="#EDEBE6"/>
+  <rect x="26" y="41" width="4" height="5" fill="#EDEBE6"/>
+  <!-- Pixel J -->
+  <rect x="35" y="18" width="12" height="5" fill="#EDEBE6"/>
+  <rect x="42" y="23" width="5" height="18" fill="#EDEBE6"/>
+  <rect x="37" y="41" width="6" height="5" fill="#EDEBE6"/>
+  <rect x="34" y="36" width="4" height="5" fill="#EDEBE6"/>
+  <!-- Persian Blue voxel dot -->
+  <rect x="50" y="41" width="5" height="5" fill="#1C39BB"/>
+</svg>

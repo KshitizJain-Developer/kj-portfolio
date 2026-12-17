@@ -1,0 +1,704 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta
+    name="description"
+    content="Personal developer portfolio of Kshitiz Jain — student developer, founder of NextDev, interested in full-stack development and aerospace engineering."
+  />
+  <meta name="author" content="Kshitiz Jain" />
+  <meta name="theme-color" content="#0B0C0E" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Kshitiz Jain — Developer Portfolio" />
+  <meta
+    property="og:description"
+    content="Student developer, founder of NextDev, exploring full-stack development and aerospace engineering."
+  />
+  <meta property="og:image" content="assets/images/og-preview.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Kshitiz Jain — Developer Portfolio" />
+  <meta
+    name="twitter:description"
+    content="Student developer, founder of NextDev, exploring full-stack development and aerospace engineering."
+  />
+  <meta name="twitter:image" content="assets/images/og-preview.png" />
+  <title>Kshitiz Jain — Developer Portfolio</title>
+  <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div class="bg-video-layer" aria-hidden="true">
+    <video
+      class="bg-video"
+      id="bg-video"
+      autoplay
+      muted
+      loop
+      playsinline
+      preload="auto"
+      poster="assets/images/wallpaper-poster.png"
+    >
+      <source src="assets/videos/wallpaper.mp4" type="video/mp4" />
+    </video>
+    <div class="bg-video-scrim"></div>
+  </div>
+
+  <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- =========================================================
+       HEADER & NAVIGATION
+       ========================================================= -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a class="wordmark" href="#home" aria-label="Kshitiz Jain — Home">
+        KJ<span class="wordmark-accent" aria-hidden="true">.</span>
+      </a>
+
+      <div class="header-controls">
+        <button
+          type="button"
+          class="cmd-trigger"
+          id="cmd-trigger"
+          aria-haspopup="dialog"
+          aria-controls="cmd-overlay"
+          aria-label="Open command menu (Ctrl+K)"
+        >
+          <span>Menu</span>
+          <kbd>Ctrl K</kbd>
+        </button>
+
+        <button
+          type="button"
+          class="nav-toggle"
+          id="nav-toggle"
+          aria-expanded="false"
+          aria-controls="site-nav"
+          aria-label="Open navigation menu"
+        >
+          <span class="nav-toggle-line" aria-hidden="true"></span>
+          <span class="nav-toggle-line" aria-hidden="true"></span>
+        </button>
+      </div>
+
+      <nav class="site-nav" id="site-nav" aria-label="Primary navigation">
+        <ul class="nav-list">
+          <li><a class="nav-link" href="#home">Home</a></li>
+          <li><a class="nav-link" href="#about">About</a></li>
+          <li><a class="nav-link" href="#projects">Projects</a></li>
+          <li><a class="nav-link" href="#skills">Skills</a></li>
+          <li><a class="nav-link" href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- =========================================================
+         HERO SECTION
+         ========================================================= -->
+    <section class="section hero" id="home" aria-labelledby="hero-heading">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <p class="eyebrow">Kshitiz Jain &mdash; Developer &amp; Aerospace Enthusiast</p>
+          <h1 class="hero-title" id="hero-heading">
+            Building ideas.<br />
+            Exploring possibilities.
+          </h1>
+          <p class="hero-subtitle">
+            Student developer exploring software, engineering and technology.
+            Learning by building, experimenting and improving.
+          </p>
+          <p class="hero-intro">
+            Focused on full-stack software fundamentals, practical problem-solving,
+            and the intersection of computation and aerospace engineering.
+          </p>
+
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#projects">Selected Projects</a>
+            <a
+              class="btn btn-secondary"
+              href="https://github.com/NextDev-Kshitiz"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              GitHub Profile
+              <span class="arrow-icon" aria-hidden="true">&#8599;</span>
+            </a>
+          </div>
+
+          <p class="action-feedback" id="hero-feedback" role="status" aria-live="polite"></p>
+
+          <div class="hero-hud" aria-label="Quick status and shortcuts">
+            <span class="hud-pill">
+              <span class="hud-dot" aria-hidden="true"></span>
+              BUILDING &amp; EXPLORING
+            </span>
+            <span class="hud-pill">NEXTDEV // AEROSPACE</span>
+            <button type="button" class="hud-pill hud-pill-btn" data-open-cmd="true">
+              PRESS CTRL+K
+            </button>
+          </div>
+        </div>
+
+        <aside class="hero-media" aria-label="Profile photograph area">
+          <figure class="portrait-frame">
+            <img
+              src="assets/images/profile.jpg"
+              alt="Portrait of Kshitiz Jain"
+              width="1254"
+              height="1254"
+            />
+            <figcaption class="portrait-caption">
+              <span>Kshitiz Jain</span>
+              <span class="mono-meta">KJ &mdash; 00</span>
+            </figcaption>
+          </figure>
+        </aside>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         ABOUT SECTION
+         ========================================================= -->
+    <section class="section section-bordered" id="about" aria-labelledby="about-heading">
+      <div class="container editorial-layout">
+        <div class="section-aside">
+          <p class="section-index">01 // ORIGIN</p>
+          <h2 class="section-title" id="about-heading">About</h2>
+        </div>
+
+        <div class="section-body reveal">
+          <p class="lead-paragraph">
+            I am Kshitiz Jain, a student developer and the founder of NextDev,
+            with a growing interest in full-stack development and aerospace engineering.
+          </p>
+          <p class="body-paragraph">
+            Most of my learning happens hands-on: breaking problems down into clear steps,
+            writing code from scratch, testing ideas, and fixing what breaks. I enjoy
+            understanding how systems work underneath the surface &mdash; whether that
+            means building web applications or studying how engineering principles apply
+            to flight and space systems.
+          </p>
+          <p class="body-paragraph">
+            Through NextDev and personal software projects, I am working to turn curiosity
+            into reliable, well-structured work while steadily strengthening my technical
+            foundation.
+          </p>
+
+          <dl class="facts-grid">
+            <div class="fact-item">
+              <dt>Role</dt>
+              <dd>Student Developer</dd>
+            </div>
+            <div class="fact-item">
+              <dt>Initiative</dt>
+              <dd>Founder of NextDev</dd>
+            </div>
+            <div class="fact-item">
+              <dt>Software Focus</dt>
+              <dd>Full-Stack Development</dd>
+            </div>
+            <div class="fact-item">
+              <dt>Engineering Interest</dt>
+              <dd>Aspiring Aerospace Engineer</dd>
+            </div>
+          </dl>
+
+          <div class="focus-grid">
+            <div class="focus-card">
+              <p class="focus-label">NextDev</p>
+              <h3 class="focus-title">Building Under NextDev</h3>
+              <p class="focus-text">
+                Founder-led initiative focused on hands-on software builds,
+                practical tooling, and learning by shipping real projects.
+              </p>
+              <a
+                class="text-link"
+                href="https://nextdevelopers.in"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Visit nextdevelopers.in
+                <span class="arrow-icon" aria-hidden="true">&#8599;</span>
+              </a>
+            </div>
+
+            <div class="focus-card">
+              <p class="focus-label">Current Focus</p>
+              <h3 class="focus-title">Software &amp; Aerospace</h3>
+              <p class="focus-text">
+                Strengthening full-stack web fundamentals, building Python CLI
+                and desktop utilities, and exploring aerospace engineering ideas.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         PROJECTS SECTION
+         Note: Descriptions, tech stacks, statuses, and repository URLs
+         are editable placeholders until verified by the owner.
+         ========================================================= -->
+    <section class="section section-bordered" id="projects" aria-labelledby="projects-heading">
+      <div class="container editorial-layout">
+        <div class="section-aside">
+          <p class="section-index">02 // BUILDS</p>
+          <h2 class="section-title" id="projects-heading">Projects</h2>
+          <p class="section-note">
+            Selected personal builds and experiments. Update each entry in
+            <code>index.html</code> as details and repositories are finalized.
+          </p>
+        </div>
+
+        <div class="section-body">
+          <div class="projects-list">
+            <!-- Project 01: SPIDEY-MEDIA -->
+            <article class="project-card reveal">
+              <div class="project-header">
+                <span class="project-number">01</span>
+                <span class="project-status">Local Build</span>
+              </div>
+
+              <h3 class="project-name">SPIDEY-MEDIA</h3>
+
+              <!-- Optional project preview image: uncomment and set your screenshot path
+              <figure class="project-preview">
+                <img
+                  src="assets/images/project-preview-placeholder.svg"
+                  alt="Preview screenshot of SPIDEY-MEDIA"
+                  loading="lazy"
+                  width="800"
+                  height="500"
+                />
+              </figure>
+              -->
+
+              <p class="project-description">
+                A Python-based local media theater served via <code>server.py</code>
+                from a configured local path, allowing any device on the same
+                network to open and browse the media theater in a browser.
+              </p>
+
+              <ul class="stack-list" aria-label="Technology stack for SPIDEY-MEDIA">
+                <li>Python</li>
+                <li>Local HTTP Server</li>
+                <li>LAN Access</li>
+              </ul>
+
+              <div class="project-footer">
+                <span class="project-repo-note">Local project &mdash; no public repository</span>
+              </div>
+            </article>
+
+            <!-- Project 02: SPIDEY-LYRICS -->
+            <article class="project-card reveal">
+              <div class="project-header">
+                <span class="project-number">02</span>
+                <span class="project-status">Personal Build</span>
+              </div>
+
+              <h3 class="project-name">SPIDEY-LYRICS</h3>
+
+              <!-- Optional project preview image: uncomment and set your screenshot path
+              <figure class="project-preview">
+                <img
+                  src="assets/images/project-preview-placeholder.svg"
+                  alt="Preview screenshot of SPIDEY-LYRICS"
+                  loading="lazy"
+                  width="800"
+                  height="500"
+                />
+              </figure>
+              -->
+
+              <p class="project-description">
+                A Spotify-connected companion that detects the currently playing
+                track and displays song lyrics alongside live playback state and
+                track details.
+              </p>
+
+              <ul class="stack-list" aria-label="Technology stack for SPIDEY-LYRICS">
+                <li>Spotify Integration</li>
+                <li>Playback Sync</li>
+                <li>Lyrics Display</li>
+              </ul>
+
+              <div class="project-footer">
+                <span class="project-repo-note">Local project &mdash; no public repository</span>
+              </div>
+            </article>
+
+            <!-- Project 03: ULTRON -->
+            <article class="project-card reveal">
+              <div class="project-header">
+                <span class="project-number">03</span>
+                <span class="project-status">Local Build</span>
+              </div>
+
+              <h3 class="project-name">ULTRON</h3>
+
+              <!-- Optional project preview image: uncomment and set your screenshot path
+              <figure class="project-preview">
+                <img
+                  src="assets/images/project-preview-placeholder.svg"
+                  alt="Preview screenshot of ULTRON"
+                  loading="lazy"
+                  width="800"
+                  height="500"
+                />
+              </figure>
+              -->
+
+              <p class="project-description">
+                A Python command-line AI assistant inspired by Jarvis, built for
+                interactive terminal workflows using an API-backed model.
+              </p>
+
+              <ul class="stack-list" aria-label="Technology stack for ULTRON">
+                <li>Python</li>
+                <li>CLI</li>
+                <li>AI API Integration</li>
+              </ul>
+
+              <div class="project-footer">
+                <span class="project-repo-note">Local project &mdash; no public repository</span>
+              </div>
+            </article>
+
+            <!-- Project 04: StudyApp -->
+            <article class="project-card reveal">
+              <div class="project-header">
+                <span class="project-number">04</span>
+                <span class="project-status">Local Build</span>
+              </div>
+
+              <h3 class="project-name">StudyApp</h3>
+
+              <!-- Optional project preview image: uncomment and set your screenshot path
+              <figure class="project-preview">
+                <img
+                  src="assets/images/project-preview-placeholder.svg"
+                  alt="Preview screenshot of StudyApp"
+                  loading="lazy"
+                  width="800"
+                  height="500"
+                />
+              </figure>
+              -->
+
+              <p class="project-description">
+                A Python Tkinter desktop study companion with persistent JSON
+                progress tracking, study timers, streak logging, and tabbed
+                learning and practice views built on the standard library.
+              </p>
+
+              <ul class="stack-list" aria-label="Technology stack for StudyApp">
+                <li>Python</li>
+                <li>Tkinter</li>
+                <li>JSON Storage</li>
+              </ul>
+
+              <div class="project-footer">
+                <span class="project-repo-note">Local project &mdash; no public repository</span>
+              </div>
+            </article>
+          </div>
+          <p class="action-feedback" id="projects-feedback" role="status" aria-live="polite"></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SKILLS SECTION
+         Note: Only display confirmed skills. Do not add proficiency bars.
+         ========================================================= -->
+    <section class="section section-bordered" id="skills" aria-labelledby="skills-heading">
+      <div class="container editorial-layout">
+        <div class="section-aside">
+          <p class="section-index">03 // LOADOUT</p>
+          <h2 class="section-title" id="skills-heading">Skills</h2>
+          <p class="section-note">
+            Editable skill categories. Only confirmed tools and languages should be
+            listed here, without artificial percentage ratings.
+          </p>
+        </div>
+
+        <div class="section-body">
+          <div class="skills-grid">
+            <div class="skill-group reveal">
+              <h3 class="skill-category">Programming</h3>
+              <ul class="skill-list">
+                <!-- TODO: Replace with confirmed programming languages -->
+                <li class="skill-placeholder">[Add confirmed languages]</li>
+                <!-- Example: <li>Python</li> -->
+              </ul>
+            </div>
+
+            <div class="skill-group reveal">
+              <h3 class="skill-category">Frontend Development</h3>
+              <ul class="skill-list">
+                <!-- TODO: Replace with confirmed frontend skills -->
+                <li class="skill-placeholder">[Add confirmed frontend skills]</li>
+                <!-- Example: <li>HTML5</li> <li>CSS3</li> <li>JavaScript</li> -->
+              </ul>
+            </div>
+
+            <div class="skill-group reveal">
+              <h3 class="skill-category">Tools</h3>
+              <ul class="skill-list">
+                <!-- TODO: Replace with confirmed tools and workflows -->
+                <li class="skill-placeholder">[Add confirmed tools]</li>
+                <!-- Example: <li>Git</li> <li>VS Code</li> -->
+              </ul>
+            </div>
+
+            <div class="skill-group reveal">
+              <h3 class="skill-category">Operating Systems</h3>
+              <ul class="skill-list">
+                <!-- TODO: Replace with confirmed operating systems -->
+                <li class="skill-placeholder">[Add confirmed operating systems]</li>
+                <!-- Example: <li>Windows</li> <li>Linux</li> -->
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         LEARNING JOURNEY SECTION
+         ========================================================= -->
+    <section class="section section-bordered" id="journey" aria-labelledby="journey-heading">
+      <div class="container editorial-layout">
+        <div class="section-aside">
+          <p class="section-index">04 // XP LOG</p>
+          <h2 class="section-title" id="journey-heading">Learning Journey</h2>
+          <p class="section-note">
+            An honest, editable log of milestones. Update dates and notes to reflect
+            real progress.
+          </p>
+        </div>
+
+        <div class="section-body">
+          <ol class="timeline">
+            <li class="timeline-item reveal">
+              <div class="timeline-date">[Editable Date / Year]</div>
+              <div class="timeline-content">
+                <h3 class="timeline-title">Early Curiosity in Computing &amp; Engineering</h3>
+                <p class="timeline-description">
+                  [Editable milestone: Describe how you started exploring programming,
+                  problem-solving, and your initial interest in technology.]
+                </p>
+              </div>
+            </li>
+
+            <li class="timeline-item reveal">
+              <div class="timeline-date">[Editable Date / Year]</div>
+              <div class="timeline-content">
+                <h3 class="timeline-title">Building First Personal Projects</h3>
+                <p class="timeline-description">
+                  [Editable milestone: Note early experiments, small utilities, or web
+                  pages built to learn core concepts by practice.]
+                </p>
+              </div>
+            </li>
+
+            <li class="timeline-item reveal">
+              <div class="timeline-date">[Editable Date / Year]</div>
+              <div class="timeline-content">
+                <h3 class="timeline-title">Founding NextDev</h3>
+                <p class="timeline-description">
+                  [Editable milestone: Summarize what inspired NextDev and what you are
+                  focusing on through this initiative.]
+                </p>
+              </div>
+            </li>
+
+            <li class="timeline-item reveal">
+              <div class="timeline-date">[Present &mdash; Editable]</div>
+              <div class="timeline-content">
+                <h3 class="timeline-title">Full-Stack Foundations &amp; Aerospace Exploration</h3>
+                <p class="timeline-description">
+                  [Editable milestone: Share what you are currently studying, building,
+                  or aiming to explore next in software and aerospace engineering.]
+                </p>
+              </div>
+            </li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         CONTACT SECTION
+         Note: Keep all contact links public-safe. Never include private
+         addresses, phone numbers, school details, or personal schedules.
+         ========================================================= -->
+    <section class="section section-bordered" id="contact" aria-labelledby="contact-heading">
+      <div class="container editorial-layout">
+        <div class="section-aside">
+          <p class="section-index">05 // PING</p>
+          <h2 class="section-title" id="contact-heading">Contact</h2>
+        </div>
+
+        <div class="section-body reveal">
+          <p class="lead-paragraph">
+            Open to connecting with fellow builders, students, and engineers.
+          </p>
+          <p class="body-paragraph">
+            Replace the placeholders below with your verified public links before
+            publishing to GitHub Pages.
+          </p>
+
+          <ul class="contact-list">
+            <li class="contact-row">
+              <span class="contact-label">Email</span>
+              <div class="contact-value-group">
+                <a
+                  class="contact-link"
+                  id="email-link"
+                  href="mailto:jainkshitiz310312@gmail.com"
+                >
+                  jainkshitiz310312@gmail.com
+                </a>
+                <button
+                  type="button"
+                  class="copy-btn"
+                  id="copy-email-btn"
+                  data-copy-target="jainkshitiz310312@gmail.com"
+                  aria-label="Copy email address"
+                >
+                  Copy
+                </button>
+              </div>
+            </li>
+
+            <li class="contact-row">
+              <span class="contact-label">GitHub</span>
+              <a
+                class="contact-link"
+                href="https://github.com/NextDev-Kshitiz"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                github.com/NextDev-Kshitiz
+                <span class="arrow-icon" aria-hidden="true">&#8599;</span>
+              </a>
+            </li>
+
+            <li class="contact-row">
+              <span class="contact-label">LinkedIn</span>
+              <a
+                class="contact-link"
+                href="https://www.linkedin.com/in/kshitiz-jain-nextdev/"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                linkedin.com/in/kshitiz-jain-nextdev
+                <span class="arrow-icon" aria-hidden="true">&#8599;</span>
+              </a>
+            </li>
+
+            <li class="contact-row">
+              <span class="contact-label">NextDev</span>
+              <a
+                class="contact-link"
+                href="https://nextdevelopers.in"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                nextdevelopers.in
+                <span class="arrow-icon" aria-hidden="true">&#8599;</span>
+              </a>
+            </li>
+          </ul>
+
+          <p class="action-feedback" id="contact-feedback" role="status" aria-live="polite"></p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =========================================================
+       FOOTER
+       ========================================================= -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="wordmark wordmark-sm">KJ<span class="wordmark-accent" aria-hidden="true">.</span></span>
+        <p class="footer-copy">
+          &copy; <span id="current-year">2026</span> Kshitiz Jain. Built with HTML, CSS, and JavaScript.
+        </p>
+      </div>
+      <div class="footer-actions">
+        <button
+          type="button"
+          class="copy-btn"
+          id="bg-clarity-toggle"
+          aria-pressed="false"
+        >
+          Wallpaper: Matte
+        </button>
+        <button
+          type="button"
+          class="copy-btn"
+          id="bg-video-toggle"
+          aria-pressed="true"
+        >
+          Background: On
+        </button>
+        <a class="text-link footer-top-link" href="#top">Back to top &uarr;</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- =========================================================
+       COMMAND PALETTE (CTRL+K / CMD+K)
+       ========================================================= -->
+  <div class="cmd-overlay" id="cmd-overlay" hidden>
+    <div
+      class="cmd-dialog"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="cmd-title"
+    >
+      <div class="cmd-header">
+        <span class="cmd-title" id="cmd-title">KJ. // COMMAND MENU</span>
+        <button
+          type="button"
+          class="copy-btn"
+          id="cmd-close"
+          aria-label="Close command menu"
+        >
+          ESC
+        </button>
+      </div>
+      <div class="cmd-search-wrap">
+        <label class="sr-only" for="cmd-input">Search sections, projects, or actions</label>
+        <input
+          type="text"
+          id="cmd-input"
+          class="cmd-input"
+          placeholder="Type a section, project, or action..."
+          autocomplete="off"
+        />
+      </div>
+      <ul class="cmd-list" id="cmd-list" role="listbox" aria-label="Command options"></ul>
+      <div class="cmd-footer">
+        <span>&uarr;&darr; Navigate</span>
+        <span>Enter Select</span>
+        <span>Esc Close</span>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

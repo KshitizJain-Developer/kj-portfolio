@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" shape-rendering="crispEdges" role="img" aria-label="Optional project preview slot">
+  <rect width="800" height="500" fill="#111317"/>
+  <!-- Block grid -->
+  <path d="M0 100 H800 M0 200 H800 M0 300 H800 M0 400 H800 M160 0 V500 M320 0 V500 M480 0 V500 M640 0 V500" stroke="#191D24" stroke-width="1"/>
+  <!-- Pixel frame -->
+  <rect x="16" y="16" width="768" height="468" fill="none" stroke="#323846" stroke-width="2"/>
+  <rect x="16" y="16" width="12" height="12" fill="#1C39BB"/>
+  <rect x="772" y="16" width="12" height="12" fill="#1C39BB"/>
+  <rect x="16" y="472" width="12" height="12" fill="#1C39BB"/>
+  <rect x="772" y="472" width="12" height="12" fill="#1C39BB"/>
+  <text x="400" y="242" text-anchor="middle" font-family="ui-monospace, 'Cascadia Code', Consolas, monospace" font-size="16" font-weight="700" letter-spacing="2" fill="#A1A6B0">PROJECT PREVIEW SLOT [16:10]</text>
+  <text x="400" y="274" text-anchor="middle" font-family="ui-monospace, 'Cascadia Code', Consolas, monospace" font-size="12" fill="#8B919E">Drop a screenshot in assets/images/ and uncomment figure</text>
+</svg>
